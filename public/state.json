@@ -1,0 +1,332 @@
+{
+ "generated_utc": "2026-12-08T16:04:43+00:00",
+ "settings": "20/60/120/30",
+ "assets": {
+  "BTC": {
+   "source": "binancecom:BTCUSDT",
+   "as_of": "2026-12-07",
+   "daily": {
+    "state": "below",
+    "since": "2026-11-12",
+    "days": 25,
+    "changes": []
+   },
+   "weekly": {
+    "state": "below",
+    "since": "2026-10-12",
+    "days": 56,
+    "changes": []
+   },
+   "last_close": 47577.6,
+   "chg7_pct": -20.2,
+   "chg30_pct": -37.3,
+   "drawdown_pct": -62.3,
+   "vs_ma200_pct": -32.6,
+   "vs_ma200w_pct": -30.6
+  },
+  "ETH": {
+   "source": "binancecom:ETHUSDT",
+   "as_of": "2026-12-07",
+   "daily": {
+    "state": "below",
+    "since": "2026-11-08",
+    "days": 29,
+    "changes": []
+   },
+   "weekly": {
+    "state": "below",
+    "since": "2026-02-02",
+    "days": 308,
+    "changes": []
+   },
+   "last_close": 1457.16,
+   "chg7_pct": -12.5,
+   "chg30_pct": -35.0,
+   "drawdown_pct": -70.6,
+   "vs_ma200_pct": -29.8,
+   "vs_ma200w_pct": -43.1
+  },
+  "SOL": {
+   "source": "binancecom:SOLUSDT",
+   "as_of": "2026-12-07",
+   "daily": {
+    "state": "below",
+    "since": "2026-11-05",
+    "days": 32,
+    "changes": []
+   },
+   "weekly": {
+    "state": "below",
+    "since": "2025-11-10",
+    "days": 392,
+    "changes": []
+   },
+   "last_close": 59.72,
+   "chg7_pct": -17.7,
+   "chg30_pct": -33.5,
+   "drawdown_pct": -79.8,
+   "vs_ma200_pct": -31.1,
+   "vs_ma200w_pct": -48.0
+  },
+  "SPY": {
+   "source": "nasdaq",
+   "as_of": "2026-12-07",
+   "daily": {
+    "state": "below",
+    "since": "2026-11-17",
+    "days": 20,
+    "changes": [
+     {
+      "date": "2026-11-17",
+      "from": "inside",
+      "to": "below",
+      "first_since": "2026-04-07"
+     }
+    ]
+   },
+   "weekly": {
+    "state": "above",
+    "since": "2025-04-21",
+    "days": 595,
+    "changes": []
+   },
+   "last_close": 721.14,
+   "chg7_pct": 0.6,
+   "chg30_pct": -5.1,
+   "drawdown_pct": -7.7,
+   "vs_ma200_pct": -1.8,
+   "vs_ma200w_pct": 23.8
+  },
+  "QQQ": {
+   "source": "nasdaq",
+   "as_of": "2026-12-07",
+   "daily": {
+    "state": "below",
+    "since": "2026-11-13",
+    "days": 24,
+    "changes": []
+   },
+   "weekly": {
+    "state": "above",
+    "since": "2026-11-23",
+    "days": 14,
+    "changes": [
+     {
+      "date": "2026-11-16",
+      "from": "above",
+      "to": "inside",
+      "first_since": "2025-04-14"
+     },
+     {
+      "date": "2026-11-23",
+      "from": "inside",
+      "to": "above",
+      "first_since": "2026-11-09"
+     }
+    ]
+   },
+   "last_close": 644.16,
+   "chg7_pct": 1.6,
+   "chg30_pct": -8.6,
+   "drawdown_pct": -15.6,
+   "vs_ma200_pct": -6.0,
+   "vs_ma200w_pct": 25.6
+  },
+  "NVDA": {
+   "source": "nasdaq",
+   "as_of": "2026-12-07",
+   "daily": {
+    "state": "below",
+    "since": "2026-11-04",
+    "days": 33,
+    "changes": []
+   },
+   "weekly": {
+    "state": "below",
+    "since": "2026-12-07",
+    "days": 0,
+    "changes": [
+     {
+      "date": "2026-11-16",
+      "from": "inside",
+      "to": "below",
+      "first_since": "2023-01-17"
+     },
+     {
+      "date": "2026-11-23",
+      "from": "below",
+      "to": "inside",
+      "first_since": "2026-11-09"
+     },
+     {
+      "date": "2026-12-07",
+      "from": "inside",
+      "to": "below",
+      "first_since": "2026-11-16"
+     }
+    ]
+   },
+   "last_close": 130.87,
+   "chg7_pct": -12.3,
+   "chg30_pct": -38.0,
+   "drawdown_pct": -46.2,
+   "vs_ma200_pct": -35.0,
+   "vs_ma200w_pct": 3.9
+  },
+  "MSTR": {
+   "source": "nasdaq",
+   "as_of": "2026-12-07",
+   "daily": {
+    "state": "below",
+    "since": "2026-11-05",
+    "days": 32,
+    "changes": []
+   },
+   "weekly": {
+    "state": "below",
+    "since": "2025-10-27",
+    "days": 406,
+    "changes": []
+   },
+   "last_close": 65.07,
+   "chg7_pct": -18.6,
+   "chg30_pct": -55.4,
+   "drawdown_pct": -88.0,
+   "vs_ma200_pct": -49.6,
+   "vs_ma200w_pct": -61.5
+  },
+  "GLD": {
+   "source": "nasdaq",
+   "as_of": "2026-12-07",
+   "daily": {
+    "state": "below",
+    "since": "2026-09-28",
+    "days": 70,
+    "changes": []
+   },
+   "weekly": {
+    "state": "below",
+    "since": "2026-12-07",
+    "days": 0,
+    "changes": [
+     {
+      "date": "2026-11-16",
+      "from": "inside",
+      "to": "below",
+      "first_since": "2023-02-21"
+     },
+     {
+      "date": "2026-11-30",
+      "from": "below",
+      "to": "inside",
+      "first_since": "2026-11-09"
+     },
+     {
+      "date": "2026-12-07",
+      "from": "inside",
+      "to": "below",
+      "first_since": "2026-11-23"
+     }
+    ]
+   },
+   "last_close": 346.38,
+   "chg7_pct": 5.8,
+   "chg30_pct": -5.5,
+   "drawdown_pct": -32.0,
+   "vs_ma200_pct": -13.3,
+   "vs_ma200w_pct": 22.6
+  }
+ },
+ "pairs": {
+  "SOL/BTC": {
+   "daily": {
+    "state": "inside",
+    "since": "2026-12-07",
+    "days": 0,
+    "changes": [
+     {
+      "date": "2026-12-03",
+      "from": "below",
+      "to": "above",
+      "first_since": "2026-10-11"
+     },
+     {
+      "date": "2026-12-04",
+      "from": "above",
+      "to": "inside",
+      "first_since": "2026-10-30"
+     },
+     {
+      "date": "2026-12-05",
+      "from": "inside",
+      "to": "above",
+      "first_since": "2026-12-03"
+     },
+     {
+      "date": "2026-12-07",
+      "from": "above",
+      "to": "inside",
+      "first_since": "2026-12-04"
+     }
+    ]
+   },
+   "latest": 0.001255212536992198
+  },
+  "ETH/BTC": {
+   "daily": {
+    "state": "above",
+    "since": "2026-12-03",
+    "days": 4,
+    "changes": [
+     {
+      "date": "2026-12-03",
+      "from": "below",
+      "to": "above",
+      "first_since": "2026-10-06"
+     }
+    ]
+   },
+   "latest": 0.030627017756255048
+  },
+  "SOL/ETH": {
+   "daily": {
+    "state": "below",
+    "since": "2026-12-07",
+    "days": 0,
+    "changes": [
+     {
+      "date": "2026-11-27",
+      "from": "below",
+      "to": "inside",
+      "first_since": "2026-09-17"
+     },
+     {
+      "date": "2026-11-30",
+      "from": "inside",
+      "to": "above",
+      "first_since": "2026-10-30"
+     },
+     {
+      "date": "2026-12-04",
+      "from": "above",
+      "to": "below",
+      "first_since": "2026-11-26"
+     },
+     {
+      "date": "2026-12-05",
+      "from": "below",
+      "to": "above",
+      "first_since": "2026-12-03"
+     },
+     {
+      "date": "2026-12-07",
+      "from": "above",
+      "to": "below",
+      "first_since": "2026-12-04"
+     }
+    ]
+   },
+   "latest": 0.04098383156276592
+  }
+ }
+}
