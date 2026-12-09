@@ -18,6 +18,10 @@ if git diff --cached --quiet; then
 fi
 GIT_SSH_COMMAND="ssh -i $HOME/.ssh/daily_brief_deploy -o IdentitiesOnly=yes" \
   git commit -q -m "Publish the brief of $(date -u +%F)"
-GIT_SSH_COMMAND="ssh -i $HOME/.ssh/daily_brief_deploy -o IdentitiesOnly=yes" \
-  git push -q origin main
+if ! GIT_SSH_COMMAND="ssh -i $HOME/.ssh/daily_brief_deploy -o IdentitiesOnly=yes" git push -q origin main; then
+  echo "daily-brief: push failed; the public page keeps yesterday's brief" >&2
+  exit 0
+fi
 echo "daily-brief: pushed"
+# Coolify does not watch this repository; ask it to rebuild so the public page follows.
+coolify deploy name daily-brief >/dev/null 2>&1 || echo "daily-brief: deploy trigger failed; the site keeps the last good build" >&2
