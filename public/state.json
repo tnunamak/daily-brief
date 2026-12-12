@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-11T12:20:00+00:00",
+ "generated_utc": "2026-12-12T12:20:00+00:00",
  "settings": "20/60/120/30",
  "assets": {
   "BTC": {
@@ -70,39 +70,39 @@
   },
   "SPY": {
    "source": "nasdaq",
-   "as_of": "2026-12-09",
+   "as_of": "2026-12-10",
    "daily": {
     "state": "below",
     "since": "2026-11-17",
-    "days": 22,
+    "days": 23,
     "changes": []
    },
    "weekly": {
     "state": "above",
     "since": "2025-04-21",
-    "days": 597,
+    "days": 598,
     "changes": []
    },
-   "last_close": 724.75,
-   "chg7_pct": -1.1,
-   "chg30_pct": -5.8,
-   "drawdown_pct": -7.3,
-   "vs_ma200_pct": -1.4,
-   "vs_ma200w_pct": 24.4
+   "last_close": 703.5,
+   "chg7_pct": -4.8,
+   "chg30_pct": -8.9,
+   "drawdown_pct": -10.0,
+   "vs_ma200_pct": -4.3,
+   "vs_ma200w_pct": 20.8
   },
   "QQQ": {
    "source": "nasdaq",
-   "as_of": "2026-12-09",
+   "as_of": "2026-12-10",
    "daily": {
     "state": "below",
     "since": "2026-11-13",
-    "days": 26,
+    "days": 27,
     "changes": []
    },
    "weekly": {
-    "state": "above",
-    "since": "2026-11-23",
-    "days": 16,
+    "state": "inside",
+    "since": "2026-12-07",
+    "days": 3,
     "changes": [
      {
       "date": "2026-11-16",
@@ -115,29 +115,35 @@
       "from": "inside",
       "to": "above",
       "first_since": "2026-11-09"
+     },
+     {
+      "date": "2026-12-07",
+      "from": "above",
+      "to": "inside",
+      "first_since": "2026-11-16"
      }
     ]
    },
-   "last_close": 653.69,
-   "chg7_pct": -0.7,
-   "chg30_pct": -9.4,
-   "drawdown_pct": -14.3,
-   "vs_ma200_pct": -4.7,
-   "vs_ma200w_pct": 27.5
+   "last_close": 632.6,
+   "chg7_pct": -5.6,
+   "chg30_pct": -12.8,
+   "drawdown_pct": -17.1,
+   "vs_ma200_pct": -7.8,
+   "vs_ma200w_pct": 23.4
   },
   "NVDA": {
    "source": "nasdaq",
-   "as_of": "2026-12-09",
+   "as_of": "2026-12-10",
    "daily": {
     "state": "below",
     "since": "2026-11-04",
-    "days": 35,
+    "days": 36,
     "changes": []
    },
    "weekly": {
     "state": "below",
     "since": "2026-12-07",
-    "days": 2,
+    "days": 3,
     "changes": [
      {
       "date": "2026-11-16",
@@ -159,48 +165,48 @@
      }
     ]
    },
-   "last_close": 132.82,
-   "chg7_pct": -12.9,
-   "chg30_pct": -39.1,
-   "drawdown_pct": -45.4,
-   "vs_ma200_pct": -33.9,
-   "vs_ma200w_pct": 5.5
+   "last_close": 125.57,
+   "chg7_pct": -19.9,
+   "chg30_pct": -41.7,
+   "drawdown_pct": -48.4,
+   "vs_ma200_pct": -37.4,
+   "vs_ma200w_pct": -0.3
   },
   "MSTR": {
    "source": "nasdaq",
-   "as_of": "2026-12-09",
+   "as_of": "2026-12-10",
    "daily": {
     "state": "below",
     "since": "2026-11-05",
-    "days": 34,
+    "days": 35,
     "changes": []
    },
    "weekly": {
     "state": "below",
     "since": "2025-10-27",
-    "days": 408,
+    "days": 409,
     "changes": []
    },
-   "last_close": 70.1,
-   "chg7_pct": -11.9,
-   "chg30_pct": -50.4,
-   "drawdown_pct": -87.1,
-   "vs_ma200_pct": -45.5,
-   "vs_ma200w_pct": -58.6
+   "last_close": 64.33,
+   "chg7_pct": -24.7,
+   "chg30_pct": -55.7,
+   "drawdown_pct": -88.2,
+   "vs_ma200_pct": -49.8,
+   "vs_ma200w_pct": -62.0
   },
   "GLD": {
    "source": "nasdaq",
-   "as_of": "2026-12-09",
+   "as_of": "2026-12-10",
    "daily": {
     "state": "below",
     "since": "2026-09-28",
-    "days": 72,
+    "days": 73,
     "changes": []
    },
    "weekly": {
-    "state": "inside",
-    "since": "2026-11-30",
-    "days": 9,
+    "state": "below",
+    "since": "2026-12-07",
+    "days": 3,
     "changes": [
      {
       "date": "2026-11-16",
@@ -213,15 +219,21 @@
       "from": "below",
       "to": "inside",
       "first_since": "2026-11-09"
+     },
+     {
+      "date": "2026-12-07",
+      "from": "inside",
+      "to": "below",
+      "first_since": "2026-11-23"
      }
     ]
    },
-   "last_close": 352.71,
-   "chg7_pct": 6.2,
-   "chg30_pct": -5.3,
-   "drawdown_pct": -30.8,
-   "vs_ma200_pct": -11.5,
-   "vs_ma200w_pct": 24.8
+   "last_close": 338.14,
+   "chg7_pct": 2.3,
+   "chg30_pct": -9.5,
+   "drawdown_pct": -33.7,
+   "vs_ma200_pct": -15.0,
+   "vs_ma200w_pct": 19.7
   }
  },
  "pairs": {
