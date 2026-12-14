@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-13T12:20:00+00:00",
+ "generated_utc": "2026-12-14T12:20:00+00:00",
  "settings": "20/60/120/30",
  "assets": {
   "BTC": {
@@ -70,25 +70,25 @@
   },
   "SPY": {
    "source": "nasdaq",
-   "as_of": "2026-12-10",
+   "as_of": "2026-12-11",
    "daily": {
     "state": "below",
     "since": "2026-11-17",
-    "days": 23,
+    "days": 24,
     "changes": []
    },
    "weekly": {
     "state": "above",
     "since": "2025-04-21",
-    "days": 598,
+    "days": 599,
     "changes": []
    },
-   "last_close": 703.5,
-   "chg7_pct": -4.8,
-   "chg30_pct": -8.9,
-   "drawdown_pct": -10.0,
-   "vs_ma200_pct": -4.3,
-   "vs_ma200w_pct": 20.8
+   "last_close": 705.29,
+   "chg7_pct": -4.5,
+   "chg30_pct": -8.3,
+   "drawdown_pct": -9.8,
+   "vs_ma200_pct": -4.1,
+   "vs_ma200w_pct": 21.1
   },
   "QQQ": {
    "source": "nasdaq",
