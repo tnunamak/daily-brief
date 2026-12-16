@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-15T12:20:00+00:00",
+ "generated_utc": "2026-12-16T12:20:00+00:00",
  "settings": "20/60/120/30",
  "assets": {
   "BTC": {
@@ -70,81 +70,75 @@
   },
   "SPY": {
    "source": "nasdaq",
-   "as_of": "2026-12-11",
+   "as_of": "2026-12-14",
    "daily": {
     "state": "below",
     "since": "2026-11-17",
-    "days": 24,
+    "days": 27,
     "changes": []
    },
    "weekly": {
     "state": "above",
     "since": "2025-04-21",
-    "days": 599,
+    "days": 602,
     "changes": []
    },
-   "last_close": 705.29,
-   "chg7_pct": -4.5,
-   "chg30_pct": -8.3,
-   "drawdown_pct": -9.8,
-   "vs_ma200_pct": -4.1,
-   "vs_ma200w_pct": 21.1
+   "last_close": 697.43,
+   "chg7_pct": -5.6,
+   "chg30_pct": -7.7,
+   "drawdown_pct": -10.8,
+   "vs_ma200_pct": -5.1,
+   "vs_ma200w_pct": 19.5
   },
   "QQQ": {
    "source": "nasdaq",
-   "as_of": "2026-12-11",
+   "as_of": "2026-12-14",
    "daily": {
     "state": "below",
     "since": "2026-11-13",
-    "days": 28,
+    "days": 31,
     "changes": []
    },
    "weekly": {
-    "state": "above",
-    "since": "2026-11-23",
-    "days": 18,
+    "state": "inside",
+    "since": "2026-12-14",
+    "days": 0,
     "changes": [
-     {
-      "date": "2026-11-16",
-      "from": "above",
-      "to": "inside",
-      "first_since": "2025-04-14"
-     },
      {
       "date": "2026-11-23",
       "from": "inside",
       "to": "above",
       "first_since": "2026-11-09"
+     },
+     {
+      "date": "2026-12-14",
+      "from": "above",
+      "to": "inside",
+      "first_since": "2026-11-16"
      }
     ]
    },
-   "last_close": 640.57,
-   "chg7_pct": -3.9,
-   "chg30_pct": -10.5,
-   "drawdown_pct": -16.0,
-   "vs_ma200_pct": -6.6,
-   "vs_ma200w_pct": 24.9
+   "last_close": 631.8,
+   "chg7_pct": -6.0,
+   "chg30_pct": -8.5,
+   "drawdown_pct": -17.2,
+   "vs_ma200_pct": -7.9,
+   "vs_ma200w_pct": 22.8
   },
   "NVDA": {
    "source": "nasdaq",
-   "as_of": "2026-12-11",
+   "as_of": "2026-12-14",
    "daily": {
     "state": "below",
     "since": "2026-11-04",
-    "days": 37,
+    "days": 40,
     "changes": []
    },
    "weekly": {
     "state": "below",
     "since": "2026-12-07",
-    "days": 4,
+    "days": 7,
     "changes": [
-     {
-      "date": "2026-11-16",
-      "from": "inside",
-      "to": "below",
-      "first_since": "2023-01-17"
-     },
      {
       "date": "2026-11-23",
       "from": "below",
@@ -159,55 +153,49 @@
      }
     ]
    },
-   "last_close": 127.53,
-   "chg7_pct": -15.9,
-   "chg30_pct": -40.3,
-   "drawdown_pct": -47.6,
-   "vs_ma200_pct": -36.3,
-   "vs_ma200w_pct": 1.3
+   "last_close": 123.62,
+   "chg7_pct": -17.9,
+   "chg30_pct": -39.6,
+   "drawdown_pct": -49.2,
+   "vs_ma200_pct": -38.2,
+   "vs_ma200w_pct": -2.2
   },
   "MSTR": {
    "source": "nasdaq",
-   "as_of": "2026-12-11",
+   "as_of": "2026-12-14",
    "daily": {
     "state": "below",
     "since": "2026-11-05",
-    "days": 36,
+    "days": 39,
     "changes": []
    },
    "weekly": {
     "state": "below",
     "since": "2025-10-27",
-    "days": 410,
+    "days": 413,
     "changes": []
    },
-   "last_close": 60.16,
-   "chg7_pct": -28.4,
-   "chg30_pct": -57.5,
-   "drawdown_pct": -88.9,
-   "vs_ma200_pct": -52.9,
-   "vs_ma200w_pct": -64.4
+   "last_close": 59.05,
+   "chg7_pct": -16.8,
+   "chg30_pct": -54.8,
+   "drawdown_pct": -89.1,
+   "vs_ma200_pct": -53.7,
+   "vs_ma200w_pct": -65.1
   },
   "GLD": {
    "source": "nasdaq",
-   "as_of": "2026-12-11",
+   "as_of": "2026-12-14",
    "daily": {
     "state": "below",
     "since": "2026-09-28",
-    "days": 74,
+    "days": 77,
     "changes": []
    },
    "weekly": {
     "state": "below",
     "since": "2026-12-07",
-    "days": 4,
+    "days": 7,
     "changes": [
-     {
-      "date": "2026-11-16",
-      "from": "inside",
-      "to": "below",
-      "first_since": "2023-02-21"
-     },
      {
       "date": "2026-11-30",
       "from": "below",
@@ -222,12 +210,12 @@
      }
     ]
    },
-   "last_close": 340.79,
-   "chg7_pct": 1.6,
-   "chg30_pct": -7.5,
-   "drawdown_pct": -33.1,
-   "vs_ma200_pct": -14.2,
-   "vs_ma200w_pct": 20.6
+   "last_close": 335.36,
+   "chg7_pct": -2.2,
+   "chg30_pct": -5.7,
+   "drawdown_pct": -34.2,
+   "vs_ma200_pct": -15.4,
+   "vs_ma200w_pct": 18.3
   }
  },
  "pairs": {
